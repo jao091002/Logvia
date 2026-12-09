@@ -1,0 +1,42 @@
+# ---- dependências e build ----
+node_modules/
+.next/
+out/
+build/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+
+# ---- segredos (NUNCA versionar) ----
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+# o modelo sem segredos deve ir para o repositório
+!.env.example
+
+# ---- banco local de desenvolvimento e arquivos enviados ----
+.pglite/
+uploads/
+
+# ---- scripts temporários ----
+scripts/_*.mjs
+
+# ---- logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ---- sistema operacional e editores ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ---- configurações locais do Claude Code ----
+.claude/settings.local.json
